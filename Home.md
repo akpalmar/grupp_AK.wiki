@@ -1,6 +1,7 @@
 Grupp_AK:
-<div></div>
+<div>
 Mida veebileht tutvustab või mis on selle lehe eesmärk?
+</div>
 <div></div>
 See on Cookie Clickkeri laadne ajaviitmisviis. Samuti tutvustame natuke Cookie Clickeri ajalugu.
 <div></div>
