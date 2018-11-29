@@ -1,4 +1,5 @@
 Grupp_AK:
+<div></div>
 Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Praegune veebileht on lihtsalt test.
 
